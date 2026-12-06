@@ -39,9 +39,33 @@ export const defaultFlyerData: FlyerData = {
       "Je transforme vos idées en applications web modernes, performantes et sécurisées.",
   },
   skills: {
-    frontend: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    backend: ["Python/Django", "Prisma", "PostgreSQL", "Node.js"],
-    tools: ["Docker", "Git", "Figma", "Vercel"],
+    frontend: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "HTML/CSS",
+      "Redux",
+      "Framer Motion",
+    ],
+    backend: [
+      "Python/Django",
+      "Node.js",
+      "Express.js",
+      "Prisma",
+      "PostgreSQL",
+      "Java/Spring Boot",
+      "GraphQL",
+    ],
+    tools: [
+      "Docker",
+      "Git",
+      "GitHub Actions",
+      "Figma",
+      "Vercel",
+      "Jest",
+      "AWS",
+    ],
   },
   pricing: [
     {
@@ -50,6 +74,7 @@ export const defaultFlyerData: FlyerData = {
         "Site one-page ou 3-4 pages. Design sur mesure, responsive et optimisé pour le référencement (SEO) de base.",
       price: "À partir de 800€",
       unit: "projet",
+      highlight: true, // <-- Déplacé ici
     },
     {
       service: "MVP / Application Web",
@@ -57,7 +82,6 @@ export const defaultFlyerData: FlyerData = {
         "Développement d'une première version fonctionnelle de votre outil métier ou SaaS. Cadrage précis du périmètre inclus.",
       price: "À partir de 3 500€",
       unit: "projet",
-      highlight: true,
     },
     {
       service: "Maintenance & TMA",
