@@ -1,7 +1,6 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Couleurs */
   --color-background: #0a0a0f;
   --color-surface: #12121a;
   --color-surface-2: #1a1a24;
@@ -11,16 +10,12 @@
   --color-accent-2: #ff9b42;
   --color-border: rgba(255, 255, 255, 0.08);
 
-  /* Typographies */
   --font-sans: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
-  --font-mono:
-    var(--font-share-tech-mono), ui-monospace, monospace; /* Mise à jour */
+  --font-mono: var(--font-share-tech-mono), ui-monospace, monospace;
 
-  /* Rayons */
   --radius-card: 1rem;
   --radius-pill: 999px;
 
-  /* Ombres (glow néon) */
   --shadow-glow: 0 0 24px rgba(34, 211, 238, 0.25);
   --shadow-glow-strong: 0 0 40px rgba(34, 211, 238, 0.45);
 }
@@ -39,7 +34,6 @@
     color: var(--color-foreground);
     font-family: var(--font-sans);
     min-height: 100dvh;
-    /* Grille "blueprint" subtile en fond */
     background-image:
       linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
       linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
@@ -49,5 +43,24 @@
   ::selection {
     background-color: var(--color-accent);
     color: var(--color-background);
+  }
+}
+
+/* --- RÈGLES POUR L'IMPRESSION (Export PDF) --- */
+@media print {
+  /* On force le format A4 et on retire les marges du navigateur */
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  /* On garde les couleurs exactes (fond noir, texte blanc, accents cyan/orange) */
+  body {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    background-color: #0a0a0f !important;
+    background-image: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
   }
 }
