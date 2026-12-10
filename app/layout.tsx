@@ -34,6 +34,15 @@ export const metadata: Metadata = {
   },
   description:
     "Développeur web full stack freelance : sites vitrines, applications web et maintenance. Performance, sécurité et accessibilité. Réponse sous 24h.",
+  // Icônes et manifest placés dans /public
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
+  manifest: "/site.webmanifest",
   authors: [{ name: "Matteo Dev-Web" }],
   creator: "Matteo Dev-Web",
   openGraph: {

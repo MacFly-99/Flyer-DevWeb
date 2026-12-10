@@ -2,6 +2,8 @@
 
 Un flyer numérique moderne, réactif et optimisé pour le partage, conçu pour un Développeur Web Full Stack. Ce projet allie un design system « Cyber/Neon » à des performances techniques de pointe pour offrir une expérience utilisateur (UX) optimale sur mobile.
 
+🌐 **[Voir le flyer en ligne](https://flyer-dev-web.vercel.app/)**
+
 ## 📑 Sommaire
 
 - [Fonctionnalités](#-fonctionnalités)
@@ -18,10 +20,10 @@ Un flyer numérique moderne, réactif et optimisé pour le partage, conçu pour 
 | Fonctionnalité                    | Description                                                                                                      |
 | --------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | 📱 **Mobile-First**               | Design compact qui tient sur un seul écran de smartphone, sans défilement (One-Screen).                          |
-| 🔗 **QR Code interactif**         | Génération dynamique d'un QR Code redirigeant vers un moyen de contact (Snapchat, Email).                        |
+| 🔗 **QR Code interactif**         | Génération dynamique d'un QR Code redirigeant vers un moyen de contact (Snapchat).                        |
 | 🎨 **Design system personnalisé** | Thème sombre à accents néon (Cyan/Orange), basé sur les variables CSS natives de Tailwind CSS v4.                |
 | 🖨️ **Export PDF natif**           | Feuille de style dédiée (`@media print`) pour un PDF au format A4, sans les éléments d'interface.                |
-| 🔒 **Sécurité renforcée**         | Content Security Policy (CSP) stricte avec nonce et en-têtes HTTP sécurisés contre les failles XSS.              |
+| 🔒 **Sécurité renforcée**         | Content Security Policy (CSP) et en-têtes HTTP de sécurité, définis dans `next.config.ts`.                       |
 | 🔍 **SEO optimisé**               | Open Graph, Twitter Cards, données structurées (JSON-LD), `sitemap.xml` et `robots.txt` générés automatiquement. |
 
 ---
@@ -52,7 +54,7 @@ Un flyer numérique moderne, réactif et optimisé pour le partage, conçu pour 
 
    ```bash
    git clone https://github.com/MacFly-99/Flyer-DevWeb.git
-   cd flyer
+   cd Flyer-DevWeb
    ```
 
 2. Installe les dépendances :
@@ -91,21 +93,20 @@ Pour modifier les informations, il suffit d'éditer l'objet `defaultFlyerData`. 
 ## 📂 Structure du projet
 
 ```text
-flyer/
+Flyer-DevWeb/
 ├── app/                  # Routes, Layout, Sitemap, Robots, SEO
 │   ├── globals.css       # Configuration Tailwind v4 et styles d'impression
 │   ├── layout.tsx        # Layout racine et métadonnées globales
 │   ├── page.tsx          # Composant principal du flyer (UI + JSON-LD)
+│   ├── not-found.tsx     # Page 404
+│   ├── opengraph-image.tsx # Image de partage générée au build
 │   ├── robots.ts         # Génération dynamique de robots.txt
 │   └── sitemap.ts        # Génération dynamique du sitemap
-├── components/           # Composants réutilisables
-│   └── ShareToolbar.tsx  # Barre de partage (Web Share API, Email, Social)
 ├── lib/                  # Logique et données
 │   ├── flyerData.ts      # Source de vérité (données personnelles, offres, etc.)
 │   └── polyfills-stub.ts # Stub pour désactiver les polyfills legacy
 ├── public/               # Assets statiques (images, favicon)
-├── proxy.ts              # Middleware de sécurité (CSP & Nonce)
-├── next.config.ts        # Configuration Next.js (Turbopack, Headers)
+├── next.config.ts        # Configuration Next.js (Turbopack, CSP, en-têtes)
 └── package.json          # Dépendances et scripts
 ```
 

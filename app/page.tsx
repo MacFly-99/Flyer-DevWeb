@@ -19,6 +19,7 @@ export default function Home() {
       email: contact.email,
       url: siteUrl,
       sameAs: [
+        `https://${contact.portfolio}`,
         `https://${contact.github}`,
         `https://${contact.linkedin}`,
         `https://${contact.instagram}`,
@@ -112,6 +113,9 @@ export default function Home() {
                   <span className="text-accent-2">performantes</span> et{" "}
                   <span className="text-accent-2">sécurisées</span>.
                 </p>
+                <p className="font-mono text-[10px] sm:text-xs text-muted mt-1 print:hidden">
+                  Sur mobile ? Touchez le QR code.
+                </p>
               </div>
             </section>
 
@@ -153,11 +157,8 @@ export default function Home() {
                   {/* Phrase d'accroche Prix */}
                   <div className="mt-1 bg-accent-2/10 border border-accent-2/30 p-1.5 sm:p-3 rounded-lg text-center shadow-[0_0_15px_rgba(255,155,66,0.15)]">
                     <p className="text-accent-2 font-black text-[9px] sm:text-xs uppercase tracking-wide leading-tight drop-shadow-[0_0_5px_rgba(255,155,66,0.5)]">
-                      <span aria-hidden="true">💥</span> Prix défiant toute
-                      concurrence ! <br />
-                      <span className="text-foreground/90 font-bold text-[8px] sm:text-[11px]">
-                        Impossible de trouver mieux sur le marché.
-                      </span>
+                      <span aria-hidden="true">💥</span> Devis gratuit et tarifs
+                      adaptés à votre budget !
                     </p>
                   </div>
                 </div>
@@ -217,7 +218,11 @@ export default function Home() {
                         >
                           ✉
                         </span>
-                        <span className="truncate">{contact.email}</span>
+                        {/* Adresse affichée en entier, coupée avant le @ */}
+                        <span className="min-w-0 wrap-break-word">
+                          {contact.email.split("@")[0]}
+                          <wbr />@{contact.email.split("@")[1]}
+                        </span>
                       </a>
                     </li>
                     <li>

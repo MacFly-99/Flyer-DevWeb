@@ -15,7 +15,9 @@ export interface FlyerData {
     phone?: string;
     github: string;
     linkedin: string;
+    /** Adresse du flyer (SEO, partage, sitemap), sans https:// */
     website: string;
+    portfolio: string;
     instagram: string;
     qrCodeUrl: string;
   };
@@ -56,7 +58,8 @@ export const defaultFlyerData: FlyerData = {
     email: "contact.matteo.devweb@gmail.com",
     github: "github.com/MacFly-99",
     linkedin: "linkedin.com/in/matteo-ventura",
-    website: "matteo-devweb-portfolio.vercel.app",
+    website: "flyer-dev-web.vercel.app",
+    portfolio: "matteo-devweb-portfolio.vercel.app",
     instagram: "instagram.com/matteo.devweb",
     qrCodeUrl: "https://snapchat.com/add/matteo.devweb",
   },
