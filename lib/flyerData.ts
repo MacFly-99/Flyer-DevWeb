@@ -5,16 +5,9 @@ export interface FlyerData {
     title: string;
     catchphrase: string;
   };
-  skills: {
-    frontend: string[];
-    backend: string[];
-    tools: string[];
-  };
+  expertises: string[];
   pricing: {
     service: string;
-    description: string;
-    price: string;
-    unit: string;
     highlight?: boolean;
   }[];
   contact: {
@@ -23,6 +16,8 @@ export interface FlyerData {
     github: string;
     linkedin: string;
     website: string;
+    instagram: string;
+    qrCodeUrl: string;
   };
   hours: {
     day: string;
@@ -33,72 +28,37 @@ export interface FlyerData {
 export const defaultFlyerData: FlyerData = {
   identity: {
     firstName: "Matteo",
-    lastName: "Ventura",
+    lastName: "Dev-Web",
     title: "Développeur Web Full Stack",
     catchphrase:
       "Je transforme vos idées en applications web modernes, performantes et sécurisées.",
   },
-  skills: {
-    frontend: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "HTML/CSS",
-      "Bootstrap",
-      "Framer Motion",
-      "Angular.js",
-    ],
-    backend: [
-      "Python/Django",
-      "Node.js",
-      "Express.js",
-      "Prisma",
-      "PostgreSQL",
-      "MySQL",
-      "MongoDB",
-      "Java Spring Boot",
-    ],
-    tools: [
-      "Docker",
-      "Git",
-      "GitHub Actions",
-      "Mermaid",
-      "Vercel",
-      "Vitest",
-      "Postman",
-      "Lighthouse",
-    ],
-  },
+  expertises: [
+    "Performance & Optimisation (SEO)",
+    "Accessibilité",
+    "Audit & Sécurisation Web",
+    "Architecture Cloud & Déploiement",
+    "Design Responsive & UI/UX",
+  ],
   pricing: [
     {
       service: "Site Vitrine",
-      description:
-        "Site one-page ou 3-4 pages. Design sur mesure, responsive et optimisé pour le référencement (SEO) de base.",
-      price: "À partir de 800€",
-      unit: "projet",
       highlight: true,
     },
     {
       service: "MVP / Application Web",
-      description:
-        "Développement d'une première version fonctionnelle de votre outil métier ou SaaS. Cadrage précis du périmètre inclus.",
-      price: "À partir de 3 500€",
-      unit: "projet",
     },
     {
       service: "Maintenance & TMA",
-      description:
-        "Évolutions, corrections de bugs, monitoring et suivi technique de vos projets existants.",
-      price: "50€ / h",
-      unit: "horaire",
     },
   ],
   contact: {
-    email: "contact@matteo-ventura.fr",
+    email: "contact.matteo.devweb@gmail.com",
     github: "github.com/MacFly-99",
     linkedin: "linkedin.com/in/matteo-ventura",
-    website: "matteo-ventura-portfolio.vercel.app",
+    website: "matteo-devweb-portfolio.vercel.app",
+    instagram: "instagram.com/matteo.devweb",
+    qrCodeUrl: "https://snapchat.com/add/matteo.devweb",
   },
   hours: [
     { day: "Lundi - Vendredi", slots: "08:00 - 20:00" },
