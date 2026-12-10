@@ -48,13 +48,11 @@
 
 /* --- RÈGLES POUR L'IMPRESSION (Export PDF) --- */
 @media print {
-  /* On force le format A4 et on retire les marges du navigateur */
   @page {
     size: A4 portrait;
     margin: 0;
   }
 
-  /* On garde les couleurs exactes (fond noir, texte blanc, accents cyan/orange) */
   body {
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
