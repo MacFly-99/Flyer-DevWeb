@@ -238,7 +238,7 @@ export default function Home() {
                         >
                           📸
                         </span>
-                        <span className="truncate">Instagram</span>
+                        <span className="truncate">matteo.devweb</span>
                       </a>
                     </li>
                   </ul>
